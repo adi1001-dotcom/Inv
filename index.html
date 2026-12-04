@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#32152f">
+<meta name="description" content="An invitation to celebrate Mum and Dad's 26th anniversary.">
+<title>Mum &amp; Dad — 26th Anniversary</title>
+<style>
+:root{--plum:#32152f;--wine:#6b344f;--gold:#b58a45;--goldlight:#e4c98e;--ivory:#fbf5e9;--paper:#f4ead8;--ink:#3b2930;--muted:#78656a;--serif:Georgia,"Times New Roman",serif;--sans:"Aptos","Segoe UI",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--ink);font-family:var(--sans);background:radial-gradient(ellipse at 12% 12%,rgba(181,138,69,.12),transparent 34%),radial-gradient(ellipse at 88% 82%,rgba(107,52,79,.10),transparent 35%),repeating-linear-gradient(0deg,rgba(80,50,35,.018) 0,rgba(80,50,35,.018) 1px,transparent 1px,transparent 5px),var(--ivory);overflow-x:hidden}
+.page{width:min(920px,calc(100% - 28px));margin:22px auto;padding:10px;position:relative;background:linear-gradient(135deg,#d7bd84,#f2dfb5 24%,#a77d3f 50%,#ead5a5 76%,#b58a45);box-shadow:0 22px 70px rgba(49,22,42,.22)}
+.page:before{content:"";position:absolute;inset:7px;border:1px solid rgba(255,255,255,.75);pointer-events:none;z-index:2}
+.inner{min-height:calc(100vh - 64px);position:relative;overflow:hidden;padding:clamp(34px,7vw,72px) clamp(22px,7vw,76px);text-align:center;background:radial-gradient(circle at 50% 0%,rgba(255,255,255,.8),transparent 42%),linear-gradient(145deg,rgba(255,255,255,.52),rgba(245,233,212,.82)),var(--paper);border:1px solid rgba(87,53,51,.18)}
+.inner:before,.inner:after{content:"❧";position:absolute;color:rgba(107,52,79,.13);font-family:var(--serif);font-size:clamp(100px,19vw,190px);line-height:1;pointer-events:none}
+.inner:before{top:-28px;left:-15px;transform:rotate(-35deg)}.inner:after{bottom:-48px;right:-10px;transform:rotate(145deg)}
+.corner{position:absolute;width:92px;height:92px;border-color:rgba(181,138,69,.55);z-index:1;pointer-events:none}
+.tl{top:20px;left:20px;border-top:1px solid;border-left:1px solid}.tr{top:20px;right:20px;border-top:1px solid;border-right:1px solid}.bl{bottom:20px;left:20px;border-bottom:1px solid;border-left:1px solid}.br{bottom:20px;right:20px;border-bottom:1px solid;border-right:1px solid}
+.content{position:relative;z-index:3;max-width:680px;margin:0 auto}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.28em;font-size:11px;font-weight:700}
+.ornament{display:flex;align-items:center;justify-content:center;gap:13px;margin:22px auto;color:var(--gold);font-size:17px}.ornament:before,.ornament:after{content:"";width:min(100px,20vw);height:1px;background:linear-gradient(90deg,transparent,var(--gold))}.ornament:after{transform:scaleX(-1)}
+h1{margin:0 0 8px;color:var(--plum);font:500 clamp(42px,8vw,76px)/1.02 var(--serif);letter-spacing:-.035em}.subtitle{color:var(--wine);font:italic clamp(18px,3.4vw,25px)/1.4 var(--serif)}
+.intro{max-width:520px;margin:24px auto 0;color:var(--muted);font:16px/1.8 var(--serif)}
+.years{margin:26px auto 20px;width:116px;height:116px;border:1px solid var(--gold);outline:1px solid rgba(181,138,69,.42);outline-offset:6px;border-radius:50%;display:grid;place-content:center;color:var(--plum);background:rgba(255,255,255,.28)}
+.years strong{font:48px/.95 var(--serif);font-weight:400}.years span{margin-top:6px;font-size:9px;letter-spacing:.22em;text-transform:uppercase}
+.invited{margin:26px auto 8px;color:var(--muted);font:italic 17px var(--serif)}.names{color:var(--plum);font:500 clamp(26px,5vw,38px)/1.25 var(--serif)}
+.details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:34px auto 0;max-width:570px}.detail{padding:19px 12px;border-top:1px solid rgba(181,138,69,.7);border-bottom:1px solid rgba(181,138,69,.7);background:rgba(255,255,255,.28)}
+.label{display:block;margin-bottom:8px;color:var(--gold);font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}.detail strong{color:var(--plum);font:500 20px/1.35 var(--serif)}
+.venue{margin:28px auto 0;color:var(--plum);font:24px var(--serif)}.address-note{margin:8px auto 0;color:var(--muted);font:14px/1.6 var(--serif)}
+.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:11px;margin:26px auto 0}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border:1px solid var(--gold);border-radius:2px;color:var(--ivory);background:var(--plum);text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font-size:10px;font-weight:700;cursor:pointer;transition:transform .2s,background .2s}
+.btn.secondary{color:var(--plum);background:transparent}.btn:hover{transform:translateY(-2px);background:var(--wine);color:white}
+.closing{margin:32px auto 0;color:var(--muted);font:italic 16px/1.6 var(--serif)}.signature{margin-top:9px;color:var(--plum);font:22px var(--serif)}footer{margin-top:30px;color:rgba(120,101,106,.75);font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+.welcome{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 35%,rgba(116,65,93,.55),transparent 45%),var(--plum);transition:opacity .65s,visibility .65s}
+.welcome.hidden{opacity:0;visibility:hidden;pointer-events:none}.welcome-card{width:min(440px,100%);padding:42px 28px;text-align:center;color:var(--ivory);border:1px solid var(--gold);outline:1px solid rgba(228,201,142,.35);outline-offset:7px;background:rgba(255,255,255,.035)}
+.welcome-card h2{margin:20px 0 8px;color:var(--ivory);font:400 36px/1.15 var(--serif)}.welcome-card p{margin:0 0 25px;color:rgba(251,245,233,.76);font:italic 16px/1.6 var(--serif)}
+.seal{width:76px;height:76px;margin:0 auto 22px;border:1px solid var(--goldlight);border-radius:50%;display:grid;place-items:center;color:var(--goldlight);font:29px var(--serif);box-shadow:inset 0 0 0 5px rgba(228,201,142,.08)}
+@media(max-width:560px){.page{width:calc(100% - 16px);margin:8px auto;padding:6px}.inner{min-height:calc(100vh - 28px);padding:45px 20px 38px}.corner{width:58px;height:58px}.tl,.tr{top:12px}.bl,.br{bottom:12px}.tl,.bl{left:12px}.tr,.br{right:12px}.details{grid-template-columns:1fr;gap:10px;margin-top:25px}.detail{padding:14px 10px}.venue{margin-top:24px}.intro{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="welcome" id="welcome">
+  <div class="welcome-card">
+    <div class="seal" aria-hidden="true">26</div>
+    <div class="eyebrow" style="color:var(--goldlight)">A celebration of love</div>
+    <h2>You're Invited</h2>
+    <p>Join us as we celebrate<br>26 beautiful years together.</p>
+    <button class="btn" id="openInvitation" type="button">Open Invitation</button>
+  </div>
+</div>
+<main class="page">
+ <div class="inner">
+  <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+  <div class="content">
+   <div class="eyebrow">Together with our families</div>
+   <div class="ornament" aria-hidden="true">✦</div>
+   <p class="subtitle">With love and gratitude,</p>
+   <h1>Mum &amp; Dad</h1>
+   <p class="subtitle">invite you to celebrate</p>
+   <div class="years"><strong>26</strong><span>Years together</span></div>
+   <p class="intro">Twenty-six years of shared dreams, countless memories and a love that continues to grow. We would be delighted to have you with us as we celebrate this special milestone.</p>
+   <div class="ornament" aria-hidden="true">❧</div>
+   <p class="invited">The celebration is hosted with love by their children</p>
+   <div class="names">A special day for Mum &amp; Dad</div>
+   <section class="details" aria-label="Event details">
+    <div class="detail"><span class="label">Date</span><strong>Saturday<br>5 December 2026</strong></div>
+    <div class="detail"><span class="label">Time</span><strong>12:05 PM</strong></div>
+   </section>
+   <div class="venue">Little Italy</div>
+   <p class="address-note">We look forward to celebrating with you.</p>
+   <div class="actions">
+    <a class="btn" href="https://maps.app.goo.gl/vmfsepu26sq7GkGs8" target="_blank" rel="noopener noreferrer">View Location</a>
+    <button class="btn secondary" id="shareInvitation" type="button">Share Invitation</button>
+   </div>
+   <p class="closing">Your presence will make the occasion even more special.</p>
+   <div class="signature">With love,<br>The Children</div>
+   <footer>26 years of love · laughter · togetherness</footer>
+  </div>
+ </div>
+</main>
+<script>
+(function(){
+ "use strict";
+ var welcome=document.getElementById("welcome");
+ var openButton=document.getElementById("openInvitation");
+ var shareButton=document.getElementById("shareInvitation");
+ function openInvitation(){if(welcome)welcome.classList.add("hidden");}
+ if(openButton)openButton.addEventListener("click",openInvitation);
+ if(welcome)welcome.addEventListener("click",function(e){if(e.target===welcome)openInvitation();});
+ if(shareButton)shareButton.addEventListener("click",async function(){
+  var message="You're invited to celebrate Mum & Dad's 26th Anniversary!\nSaturday, 5 December 2026 at 12:05 PM\nLittle Italy\nLocation: https://maps.app.goo.gl/vmfsepu26sq7GkGs8";
+  try{
+   if(navigator.share){await navigator.share({title:"Mum & Dad's 26th Anniversary",text:message,url:window.location.href});}
+   else if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(message+"\n"+window.location.href);shareButton.textContent="Copied!";setTimeout(function(){shareButton.textContent="Share Invitation";},2200);}
+   else{window.prompt("Copy this invitation:",message+"\n"+window.location.href);}
+  }catch(err){if(err&&err.name!=="AbortError")window.prompt("Copy this invitation:",message+"\n"+window.location.href);}
+ });
+}());
+</script>
+</body>
+</html>
